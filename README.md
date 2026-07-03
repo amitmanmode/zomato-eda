@@ -27,7 +27,10 @@ This project performs Exploratory Data Analysis (EDA) on a Bangalore Zomato rest
 - Online Order vs Rating
 - Cost vs Rating
 
+
 ## 🚀 Author
+
 **Amit Manmode**
 
-LinkedIn: https://www.linkedin.com/in/amitmanmode/
+- LinkedIn: https://www.linkedin.com/in/amit-manmode
+- GitHub: https://github.com/amitmanmode
